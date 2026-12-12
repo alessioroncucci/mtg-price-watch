@@ -348,6 +348,7 @@ id,name,set,cn,oid,cmc,ci,type,tr,artist
 0271550a-0610-4e21-849a-f29547a77bdc,Momentous Fall,ROE,197,6a5ce1b0-ac78-4a74-9eb7-4064e1687bf1,4,G,Instant,,Tomasz Jedruszek
 02729948-9b74-453f-a268-2f29b48a29ee,Wastes,PLST,OGW-183,05d24b0c-904a-46b6-b42a-96a4d91a0dd4,0,,Basic Land,,Jason Felix
 0279fd3c-9252-4958-9d7a-5f33aa25907e,Whir of Invention,AER,49,152b91c9-cc07-4ca8-944f-9bc2242a2283,3,U,Instant,,Christine Choi
+027dc6b6-cf74-423d-a6b4-3d7feb05a809,Rampart Architect,TDC,87,b0edba6f-8f54-4dc4-b952-20b57a797d60,4,G,Creature — Elephant Advisor,Extended art,Eelis Kyttanen
 02805527-943c-4d88-9d80-50ed71a14af2,Elvish Spirit Guide,DMR,338,6b0e23cf-7d68-4329-86db-7adc26abd86b,3,G,Creature — Elf Spirit,Cornice retro,Anna Steinbauer
 02830294-431a-4402-aafe-f29f224d7d0b,Jedit Ojanen of Efrava,PLST,PLC-131,c065a7c0-272b-4b7e-a41c-7164352cd189,6,G,Legendary Creature — Cat Warrior,,Carl Critchlow
 02842e77-7475-4fe5-9d2e-f3c8ba56bc88,Ghostway,RVR,19,c8981af1-b0aa-4c19-8520-a7fb59018bc8,3,W,Instant,,Jim Murray
@@ -2917,6 +2918,7 @@ id,name,set,cn,oid,cmc,ci,type,tr,artist
 1346fa14-1d9f-4c6a-887d-d3a93de00743,Essence Sliver,LGN,13,1f35f5e3-ddd1-4293-96f8-1181bbda77eb,4,W,Creature — Sliver,Cornice retro,Glen Angus
 1348aa65-85e7-4ac7-bcdb-a83f2c3aa1a6,Vorapede,DKA,131,fd44986c-cf37-4f6e-b8d6-1795ec794b5f,5,G,Creature — Insect,,Slawomir Maniak
 134d3484-5e64-407a-b218-7a83cdaa4236,"Nashi, Searcher in the Dark // Nashi, Searcher in the Dark",ADSK,43,0a2489a2-3936-4785-b338-73cb241457a2,0,,Card // Card,Borderless · Stamped,Ashley Mackenzie
+13505866-6ce9-4d11-b3f3-fc2f09839b71,Brass's Bounty,RIX,94,63b0538e-aa94-4e23-adf1-704cbf5bc3e5,7,R,Sorcery,,Grzegorz Rutkowski
 13556e56-24bf-4149-a61f-80850cfc0523,Crash Through,SLD,591,41c15160-ee8c-42e3-bc6c-593b8c8ae335,1,R,Sorcery,Borderless · Invertita · Sldbonus,Tyler Walpole
 13571bf6-44e1-4975-999d-c44e6709dd5d,Helm of Awakening,DMR,379,f2fcef65-4873-4b1f-a257-b8648097c990,2,,Artifact,Cornice retro,Adam Rex
 135a7cf6-0bea-4f5b-b768-e7b6a8b78508,Steam Vents,PGRN,257p,17039058-822d-409f-938c-b727a366ba63,0,RU,Land — Island Mountain,Setpromo · Promopack · Stamped,Jonas De Ro
@@ -3723,6 +3725,7 @@ id,name,set,cn,oid,cmc,ci,type,tr,artist
 18adafe6-de67-4101-8b39-b53ab695ec4a,Crypt of Agadeem,TDC,354,4fe8af73-c84a-44bd-9739-ee5c8b027874,0,B,Land,,Jason Felix
 18adbda4-8d36-47cd-afbc-c785aaa8ed80,Blightsteel Colossus,2XM,235,e80772e2-8623-4094-81a2-70828b2b151c,12,,Artifact Creature — Phyrexian Golem,,Chris Rahn
 18b08510-9cf4-4723-96f3-d1a873d710a4,City of Brass,WC00,nl321,f25351e3-539b-4bbc-b92d-6480acf4d722,0,,Land,Cornice retro,Tom Wänerstrand
+18b1a4ee-437f-4a08-b176-8342d526143f,Valiant Veteran,DMU,38,ba21f18e-ee65-4c10-92c9-b9fb41510eba,2,W,Creature — Kor Soldier,,Néstor Ossandón Leal
 18b26e53-1fc2-4d07-a56f-9000ed25580d,"Urza, Lord High Artificer",DMR,71,e87906d2-db1a-4e19-b910-adb4eb339945,4,U,Legendary Creature — Human Artificer,,Grzegorz Rutkowski
 18b77346-d6e4-4d2f-b054-19fdea686d40,Abundant Growth,SLD,1135,947a2665-2f4d-4193-8768-118f85334549,1,G,Enchantment — Aura,Borderless · Full art · Poster,Ian Jepson
 18b8abf0-e8c3-4c19-bdf1-18aabe75a3de,"Felisa, Fang of Silverquill",CLB,845,39144f72-789e-457a-a7e7-862f90c34e15,4,BW,Legendary Creature — Vampire Wizard,,Sara Winters
@@ -4678,6 +4681,7 @@ id,name,set,cn,oid,cmc,ci,type,tr,artist
 1ee74605-63be-41cd-a6ba-1b33f8094ec9,Bramble Familiar // Fetch Quest,WOE,283,68f36dfa-bbd2-4860-b09b-37e35136be72,2,G,Creature — Elemental Raccoon // Sorcery — Adventure,Showcase,Alayna Danner
 1ee78a73-10af-461a-9fd3-962fc1f0ccb0,Second Harvest,BLC,123,61a6341e-0d36-44b6-8026-9c87c8ef61cb,4,G,Instant,,Serena Malyon
 1ee8255a-44f6-4faa-9843-15432bf751ea,Stomping Ground,TRK,299,16052b52-ade1-406f-a06b-ce7ea607fb63,0,GR,Land — Mountain Forest,Universesbeyond,Arthur Haas
+1ee86efa-248e-4251-b734-f8ad3e8a0344,"Jodah, Archmage Eternal",DOM,198,8be4745e-36d8-430f-945e-c8a7fde9b4f6,4,BGRUW,Legendary Creature — Human Wizard,,Yongjae Choi
 1eea1199-6b07-430c-b100-c5825a23d8b0,Circle of Protection: Black,2ED,10,7a5a8414-4da4-4dd0-93ae-210d50f4d6f6,2,W,Enchantment,Cornice retro,Jesper Myrfors
 1eea8122-00c2-4d00-b87b-12eea86b16ba,Cursed Land,LEB,98,0d61239f-28e4-4adb-8f6e-b56e9c8699af,4,B,Enchantment — Aura,Cornice retro,Jesper Myrfors
 1ef11052-ec22-4e18-b088-490808b897dd,"Braids, Arisen Nightmare",PLST,DMU-84,e0445c80-fa53-4c3e-881e-940e9fce7f57,3,B,Legendary Creature — Nightmare,,Heonhwa
@@ -5501,6 +5505,7 @@ id,name,set,cn,oid,cmc,ci,type,tr,artist
 249bf4b2-9239-4303-9c5d-81d06f6b7fb1,"Gadrak, the Crown-Scourge",TDC,214,42d7ec93-0943-43e2-9b65-b7edc3349410,3,R,Legendary Creature — Dragon,,Daarken
 249c188d-c11d-46f7-a2d8-a67df4ba401b,Rafiq of the Many,ALA,185,c6e17443-2379-419d-8c32-13ea9bf52993,4,GUW,Legendary Creature — Human Knight,,Michael Komarck
 249db4d4-2542-47ee-a216-e13ffbc2319c,"Emrakul, the Aeons Torn",2X2,1,900ca697-ad38-4b2b-bc74-2ff7eb6ea951,15,,Legendary Creature — Eldrazi,,Mark Tedin
+249ec37d-c4ed-4af6-8c30-bcec13c108fd,Thunderblust,MM2,131,30d961f7-aae2-4e5a-8f83-9dc17c7dee47,5,R,Creature — Elemental,,Dan Murayama Scott
 249f009a-07da-41e6-909c-64e17208ed2e,Bow of the Hunter,THP3,7e,3bd81f98-a93e-4b35-bdc5-4cc30649130c,0,,Hero Artifact — Equipment,Instore,Chuck Lukacs
 249ff72b-30cf-44e8-a592-540a501589e8,Regal Behemoth,CMM,651,797c2b1c-c373-4735-b397-f561559c7c61,6,G,Creature — Dinosaur,Borderless · Invertita,Kev Walker
 24a14ac5-0b7e-4441-9963-782a7cda3f4a,The Walls of Ba Sing Se,TLA,261,af7d7da5-aff5-48e1-901a-f81257a85f71,8,,Legendary Artifact Creature — Wall,Universesbeyond,Arthur Yuan
@@ -8215,6 +8220,7 @@ id,name,set,cn,oid,cmc,ci,type,tr,artist
 36bd614f-ab3b-4ad1-ab5c-a7ca0a641f32,Talisman of Indulgence,FRC,63,1d9aeaaa-66f6-41cb-9bac-162d6fd8662c,2,BR,Artifact,,Mike Dringenberg
 36c22e93-4b37-4912-9491-eff17510b08d,Ill-Tempered Loner // Howlpack Avenger,DBL,429,6e0b3317-394d-42cc-a350-cb5ce051787a,4,R,Creature — Human Werewolf // Creature — Werewolf,Invertita · Sunmoondfc,Grzegorz Rutkowski
 36c3288b-ab10-40df-a0ce-17ee4ecdb98e,Boros Charm,CMR,442,2679d0dd-ba30-4a1c-b6a0-b3ac6c790496,2,RW,Instant,,Zoltan Boros
+36c8c075-9597-412e-9fc4-9d73b4405d12,Alseid of Life's Bounty,THB,1,d371031e-78be-4964-b521-b1eaa22a5480,1,W,Enchantment Creature — Nymph,Enchantment,Magali Villeneuve
 36c959c3-dd37-46ca-850f-f423955effe3,Feign Death,PLST,AFR-103,f718e507-296b-4f22-842b-5fb91322069b,1,B,Instant,,Maria Zolotukhina
 36ca06a1-9b9a-49a2-9c47-9b72228621bc,Weakness,LEA,134,f07a24c0-bf3c-4733-9473-c6be3b16950e,1,B,Enchantment — Aura,Cornice retro,Douglas Shuler
 36cb477d-85b1-4cb4-a4b7-c700a3a0e148,Phyrexian Delver,C13,86,a13cbac0-4c76-4970-b61e-5f4e020ee95c,5,B,Creature — Phyrexian Zombie,,Igor Kieryluk
@@ -8224,6 +8230,7 @@ id,name,set,cn,oid,cmc,ci,type,tr,artist
 36d3da9c-cb7a-4cea-b6e6-6722bd16c73c,Sundial of the Infinite,M12,218,79d46e09-2548-440f-9c02-3c3dc39a0cd1,2,,Artifact,,Vincent Proce
 36d4574a-3266-4497-b145-fb25820d8a7f,"Goreclaw, Terror of Qal Sisma",M19,186,befb211f-37ca-4083-98d4-9ff1f28be3f2,4,G,Legendary Creature — Bear,,Svetlin Velinov
 36d8a605-b20a-49b3-8b03-9c62e2e7e6c7,Imperious Perfect,EVG,8,3fa71348-fa4d-4f39-a451-cf1570591991,3,G,Creature — Elf Warrior,,Scott M. Fischer
+36d9271d-6dbf-4640-9222-721a7a3ccc08,Dissipate,MIR,61,4b2e9aa9-6f91-41de-84b6-e9a89be06a53,3,U,Instant,Cornice retro,Richard Kane Ferguson
 36da118a-d54d-489d-85da-5cbcd0d80519,Island,POR,202,b2c6aa39-2d2a-459c-a555-fb48ba993373,0,U,Basic Land — Island,Cornice retro,Eric Peterson
 36da8a69-2547-4836-ac33-805306a7f3af,Rekindling Phoenix,PRIX,111p,f34be4b8-126d-4b5c-8ebb-23b5e5370012,4,R,Creature — Phoenix,Setpromo · Promopack · Stamped,Jason Rainville
 36db5cb3-b301-4601-9adc-193f682e2c45,"Neyali, Suns' Vanguard",ONC,38,4012b400-7dcd-43d6-8806-39a3cb743d8f,4,RW,Legendary Creature — Human Rebel,Extended art,Bryan Sola
@@ -8740,6 +8747,7 @@ id,name,set,cn,oid,cmc,ci,type,tr,artist
 3a9889ab-3527-414e-9c30-539f0608bd2b,Commercial District,MKM,324,b33656ae-3473-4223-845f-f9147f87678b,0,GR,Land — Mountain Forest,Borderless · Invertita,Sergey Glushakov
 3a98c51f-c55c-4bd9-853b-65b8bad5a29f,Human // Wolf,F12,1a,38cbe58a-c740-4d24-b09f-28922aa767c2,0,GW,Token Creature — Human // Token Creature — Wolf,Full art · Tourney · Fnm,Lars Grant-West
 3a99d9bc-da4e-488b-bc4a-90594c072b66,Rite of the Dragoncaller,FDN,467,5097f4e6-50af-4641-909f-db44abf0ce32,6,R,Enchantment,Enchantment · Extended art,PINDURSKI
+3a9a1ecf-29f6-474e-bbcf-3455d388aa94,Goblin Sledder,ONS,209,ae93292a-458a-441b-a7de-4b10f0d20cc0,1,R,Creature — Goblin,Cornice retro,Ron Spencer
 3a9bc174-1d10-49bf-af4f-2f6061b1796e,Snake Basket,6ED,312,12236231-7c6e-4edc-87dc-737115843185,4,,Artifact,Cornice retro,Roger Raupp
 3a9d1082-a862-45d4-9e5e-392e879fead6,Zuran Orb,ICE,350,08cb8a30-9cb4-4517-bee5-8848aa60d1a2,0,,Artifact,Cornice retro,Sandra Everingham
 3a9df9dd-a480-406c-ba28-94895fbfb574,"Galactus, Devourer of Worlds",MSC,8,4232995b-68c0-4514-8cde-bc62b9d1cbaa,10,,Legendary Creature — Elder Alien,Surge foil · Universesbeyond,Piotr Dura
@@ -8809,6 +8817,7 @@ id,name,set,cn,oid,cmc,ci,type,tr,artist
 3b270a91-e055-497a-a82d-e020c392f2d8,Cave People,4BB,181,6a4e8d44-e6ee-40f7-8df4-52fa4cb346aa,3,R,Creature — Human,Cornice retro,Drew Tucker
 3b272b9a-9348-4eaa-8978-2fe549182c84,Sevinne's Reclamation,DMR,27,1b9f9f5b-8712-4f00-90cb-1b7b9970eccc,3,W,Sorcery,,Zoltan Boros
 3b2e11ff-4fc5-4f94-b460-943b653acfb2,Elvish Archdruid,GN3,93,6e2c2423-d854-4478-99e6-64f29851f026,3,G,Creature — Elf Druid,,Raymond Swanland
+3b2e604b-5ca5-4b17-834c-9067f1605147,Imperious Perfect,PLST,CMA-118,3fa71348-fa4d-4f39-a451-cf1570591991,3,G,Creature — Elf Warrior,,Scott M. Fischer
 3b2f562f-00d1-41da-a6ac-bc019cce7fe7,Hypnotic Siren,JOU,42,54aede54-4f7d-40f5-bad0-2448293e2cf0,1,U,Enchantment Creature — Siren,Enchantment,James Ryman
 3b303ea3-9f4d-4c28-9446-285a23f841a0,Ravenous Robots,TMT,106,45873747-f2a4-4d83-9492-bfc97df7b605,2,R,Artifact Creature — Robot,Universesbeyond,Kevin Sidharta
 3b3134b3-1bad-4b41-9e56-700125ff31fa,Tree of Tales,DSC,319,8b4aa971-b919-4750-8388-33d4f42c9280,0,G,Artifact Land,,John Avon
@@ -9882,6 +9891,7 @@ id,name,set,cn,oid,cmc,ci,type,tr,artist
 4278a127-5f3c-4948-88bd-2af4f6834a03,Valley Rotcaller,BLB,313,8da0599a-8f63-4dba-857f-b4e10b7191b6,2,B,Creature — Squirrel Warlock,Borderless · Showcase · Invertita,A. M. Sartor
 4278f7bd-afff-4a1d-a0bb-bf9ce3ad5a2e,Primal Surge,AVR,189,44b12ccc-81cb-4ec1-891e-4bf706e53aa4,10,G,Sorcery,,David Rapoza
 427d7eab-24e3-41de-8444-d9a2c96f526f,Wear // Tear,PIP,222,9842734c-1eac-4509-a731-4c22017ae586,3,RW,Instant // Instant,Universesbeyond,Constantin Marin & Diego Gisbert
+42801918-3601-4c4a-834b-b886f3244ca3,Falkenrath Pit Fighter,PMID,137p,46d6bc30-9a21-4476-947b-87951cd9c882,1,R,Creature — Vampire Warrior,Promopack · Stamped,Anna Fehr
 428343cf-54e6-42df-aee3-d85e6874e437,Endless Evil,CLB,615,05157e8e-4c8c-455e-a5a1-de8271951c51,3,U,Enchantment — Aura,Extended art,Diego Gisbert
 42852efb-6ab1-42cf-8678-8154f29039bd,Dryad Arbor,PLST,FUT-174,e996cd67-739c-40f4-b276-0042acf26c71,0,G,Land Creature — Forest Dryad,,Eric Fortune
 4286098f-b308-4af9-97b6-7b766fe03a8f,Zuran Orb,PTC,pp350,08cb8a30-9cb4-4517-bee5-8848aa60d1a2,0,,Artifact,Cornice retro,Sandra Everingham
@@ -9946,6 +9956,7 @@ id,name,set,cn,oid,cmc,ci,type,tr,artist
 42eca98e-a164-4f70-a0b0-7a604863f30b,Exquisite Firecraft,ORI,143,e83c617f-1e07-40db-9b12-ae01122a3e24,3,R,Sorcery,,Chase Stone
 42ecb371-53aa-4368-8ddd-88ae8e90ae0c,Chaotic Aether,OPCA,1,6dc67a65-31bf-4535-9e02-8f6d6ecefde5,0,,Phenomenon,,Dan Murayama Scott
 42ecba4b-9624-428f-a8af-dd88139ab13c,Swords to Plowshares,CMM,841,b1544f21-7e98-461b-aed5-e748b0168c52,1,W,Instant,,Sam Wolfe Connelly
+42ed35e9-51cd-468a-86a9-9412553cf50d,Village Rites,INR,137,365548fb-5acc-4a8a-b20b-26d28b7d029f,1,B,Instant,,Bud Cook
 42edc09b-29e7-41d1-ad4b-b904f2976a66,"Sephiroth, Fallen Hero",FIC,182,ca9ab230-51e2-4ef2-a7b9-4e325d9f9657,5,RW,Legendary Creature — Human Avatar Soldier,Extended art · Universesbeyond · Ffvii,Ittoku
 42ee4e0e-1139-42c1-b014-242c306321e7,"Jirina, Dauntless General",MAT,167,fda76032-7e6f-416f-8874-2a0642837522,2,BW,Legendary Creature — Human Soldier,Extended art,Cristi Balanescu
 42f01cba-43d4-46ad-b7a5-d7631b0e1347,Tolarian Terror,DMU,72,b9d0f2e1-62c2-44fd-ad38-471daf17bb0a,7,U,Creature — Serpent,,Vincent Christiaens
@@ -10418,6 +10429,7 @@ id,name,set,cn,oid,cmc,ci,type,tr,artist
 4644693e-ae7e-49ad-89be-ffe3dc8f2b6e,Worship,LTC,522,99f9a4c8-b59f-4a41-8577-6c1e4684b240,4,W,Enchantment,Borderless · Invertita · Silver foil,Tim Hildebrandt & Greg Hildebrandt
 4645eebf-c9fc-4ee7-b646-61dc1205b4b0,Swords to Plowshares,TRC,429,b1544f21-7e98-461b-aed5-e748b0168c52,1,W,Instant,Surge foil · Universesbeyond,Pablo Mendoza
 464adbae-70ea-48e1-b8ae-b404766f7a5a,Seven Dwarves,ELD,141,526ca4a9-3f50-4f7a-8169-2bda95792401,2,R,Creature — Dwarf,,Jason Rainville
+464dbaf6-8430-45af-b982-9099e6c6e8a7,Consuming Aberration,CLB,840,9b55fb72-237d-4935-b645-8ebc6eb4140e,5,BU,Creature — Horror,,Domenico Cava
 4650ebaf-8e9f-431c-998d-e0f426b24d41,Swamp,BLB,273,56719f6a-1a6c-4c0a-8d21-18f7d7350b68,0,B,Basic Land — Swamp,Full art,John Thacker
 4652c51c-881f-4732-872d-17f60847ef29,Counterspell,WC01,ar67,cc187110-1148-4090-bbb8-e205694a39f5,2,U,Instant,Cornice retro,Mark Romanoski
 4653832d-ccc3-438a-8f64-e5f5cc995df4,Coldsteel Heart,CM2,181,21d700e8-0255-418e-96a0-6fe05b3f836d,2,,Snow Artifact,,Mark Romanoski
@@ -11089,6 +11101,7 @@ id,name,set,cn,oid,cmc,ci,type,tr,artist
 4b03e3d4-aa62-428b-9f99-3ed93506defa,Thraben Inspector,INR,301,caa02547-66e3-4e27-a2d3-5e94f3e7a069,1,W,Creature — Human Soldier,Borderless · Invertita,Aurore Folny
 4b0453cd-62ab-41ba-8d9c-9d6d25dc9a56,Leonin Arbiter,SOM,14,a33f6070-590c-4be8-9180-b1ac2608cbc4,2,W,Creature — Cat Cleric,,Shelly Wan
 4b04a178-f8bf-4804-a676-8b8f7c569ab6,Diamond City,PIP,439,88e29d50-1680-495d-be84-b92b4c9e636f,0,,Land,Extended art · Universesbeyond,Pascal Quidault
+4b05ada5-8e5f-4158-bd28-e6c24e4a2299,The First Iroan Games,THB,170,58934f6d-1aa2-414c-85c6-955a1e26d675,3,G,Enchantment — Saga,,Noah Bradley
 4b073ac1-be1b-49c0-98b4-bf8165e2f872,Wood Sage,TMP,275,6fde7bb3-2539-411f-8733-36ce9595dfd5,2,GU,Creature — Human Druid,Cornice retro,Paolo Parente
 4b073e3f-6a6f-495a-ab16-39d906b660f1,Blurred Mongoose,INV,183,588a5bac-dcad-410e-8878-0230500c2e3a,2,G,Creature — Mongoose,Cornice retro,Heather Hudson
 4b0773b7-ae25-4fb0-aff1-1c91af81e70a,Jungle Basin,CMA,258,f922f90a-b1a2-4630-9266-40726ca89f74,0,G,Land,,John Avon
@@ -11454,6 +11467,7 @@ id,name,set,cn,oid,cmc,ci,type,tr,artist
 4d4f4d41-232d-4377-be69-de590b880edb,"Arwen, Weaver of Hope",LTC,35,c0891157-f3dd-4866-866f-fd13e9be9633,3,G,Legendary Creature — Elf Noble,Universesbeyond,Axel Sauerwald
 4d502370-a5d9-41b6-a1d3-fa9626b4fc8b,"Spider-Woman, Stunning Savior",SPM,230,be2b9c6d-4ecb-49ec-b276-4aa93c5dfc00,2,UW,Legendary Creature — Spider Human Hero,Borderless · Showcase · Invertita,Roberta Ingranata
 4d507db6-29a6-4816-8e37-5b6e318d740f,Crux of Fate,FIC,275,52a0dae4-2a95-487e-acd4-eabdb2d031e2,5,B,Sorcery,Ffxiv · Surge foil · Universesbeyond,Alexander Mokhov
+4d50a9d5-4eb7-4eb9-bdf5-5a7703b4c6b6,Chaos Wand,AFC,201,0b95c115-6745-4ce1-896b-9021e93c161e,3,,Artifact,,Kari Christensen
 4d50fa57-db11-419e-b73b-666a6b25f7de,Elvish Mystic,TSR,360,3f3b2c10-21f8-4e13-be83-4ef3fa36e123,1,G,Creature — Elf Druid,Cornice retro,Wesley Burt
 4d514db4-cf57-4442-a7c9-7373a2a42c0d,Tarmogoyf,PIP,349,45900b2f-f6a9-4c42-9642-008f3c1cf6dd,2,G,Creature — Lhurgoyf,Showcase · Invertita · Universesbeyond,Robin Olausson
 4d559369-59eb-4c8f-8bc1-987a529037b8,Kher Keep,PLST,TSP-275,79638767-fbc7-451a-b29f-d93f2ac6f102,0,R,Legendary Land,,Paolo Parente
@@ -12321,6 +12335,7 @@ id,name,set,cn,oid,cmc,ci,type,tr,artist
 5313fdc4-cce8-469a-8bcd-715924652c46,Great Furnace,WC04,ap282,f4819061-b0b5-48ab-af7b-6525c3d2eab7,0,R,Artifact Land,,Rob Alexander
 5314a802-85d6-4d7b-ae9a-ca64eec652cf,Riptide Mangler,LGN,51,d5a4edda-fb04-43fa-8e0e-cc9f19b0776b,2,U,Creature — Beast,Cornice retro,Arnie Swekel
 5315d3d0-72b4-4006-840c-1ec2a1e743fd,Fangren Marauder,PLST,MBS-79,e154e612-4041-4fb7-903f-917588dbe58e,6,G,Creature — Beast,,James Ryman
+5319c0b1-de54-492a-bdea-85a5a75d693e,Stalactite Stalker,LCI,122,c8c28807-8abf-4f91-81f3-1d7d9e856c25,1,B,Creature — Goblin Rogue,,Olivier Bernard
 531c8c4f-8a87-4c15-900a-f8b81fd7d0e4,March of Swirling Mist,PNEO,61p,debc69ea-372a-4720-838a-16856cd50b07,1,U,Instant,Promopack · Stamped,Iris Compiet
 531cba81-afd7-4be4-adec-87edb77ba2a9,Archangel of Thune,M14,5,4f2d4538-dc1d-4c09-964b-b0d7c240fb7d,5,W,Creature — Angel,,James Ryman
 531d60ad-39f6-4d79-b276-ec70636b123b,Cut // Ribbons,PLST,AKH-223,98a5bf1a-1088-4339-9a9b-6ee5e4956cf1,4,BR,Sorcery // Sorcery,,Raymond Swanland
@@ -13241,6 +13256,7 @@ id,name,set,cn,oid,cmc,ci,type,tr,artist
 592cbafc-ab4e-461f-b64f-0bf9d83aaff3,Atomize,PIP,94,4b457bc2-2d8c-42cb-9a63-bb4c459d14e3,4,BG,Instant,Universesbeyond,Josu Solano
 592d08a6-730c-45a3-9d17-d724d2bdfbcd,Intrepid Hero,8ED,26,63c1dfcc-9d47-4dee-b4e6-1f50e716cf9e,3,W,Creature — Human Soldier,,Greg Hildebrandt
 592eeacb-9f9d-4072-9e68-7d21020da290,Symbiotic Wurm,WC03,pk289,99e3b8ee-29e3-41de-af31-a4e8800c4619,8,G,Creature — Wurm,,Matt Cavotta
+59313b00-ac75-484a-ad74-db9d8960c0f8,Spine of Ish Sah,MBS,136,02f062f5-8012-4440-ac12-49fc49822106,7,,Artifact,,Daniel Ljunggren
 59327a58-cd41-479c-81c7-31c9d3b29508,Rhys the Redeemed,SHM,237,f7252190-ad24-4ba3-a644-2790dd1d680d,1,GW,Legendary Creature — Elf Warrior,,Steve Prescott
 59329155-a423-4e8d-a7d4-c99555ff5ed1,Maraxus of Keld,WTH,111,af4b67c5-53dc-4e4d-9ec4-fa51cc3cd49a,6,R,Legendary Creature — Human Warrior,Cornice retro,Adrian Smith
 5932cd89-e85d-4080-8c0f-f5d1fe399bf1,Web,CEI,229,5aa12aff-db3c-4be5-822b-3afdf536b33e,1,G,Enchantment — Aura,Cornice retro,Rob Alexander
@@ -13541,6 +13557,7 @@ id,name,set,cn,oid,cmc,ci,type,tr,artist
 5b00ba77-e409-4410-a47a-7fd0a81b27f1,Miss Highwater,MBC,16,75d7f864-1240-43f5-8dd5-a5f7577bfa5b,4,B,Legendary Creature — Demon Advisor,,Marius Bota
 5b012532-1186-4dc8-9d42-867e418b0280,Banefire,M19,130,5eff8a06-e0d6-435a-a7c0-db9f9d98636a,1,R,Sorcery,,Raymond Swanland
 5b0275b1-64bc-4c78-ac1a-9bd31399b946,Sunpetal Grove,FIC,432,402ec768-76fb-474e-ae74-babc90d833c4,0,GW,Land,Surge foil · Ffx · Universesbeyond,Vaigintas Pakenis
+5b03132c-0bb7-48f9-babd-6e106d8f202c,Greenwarden of Murasa,BFZ,174,2facb1b3-4522-4610-a0ab-29ac53ca7fcd,6,G,Creature — Elemental,,Eric Deschamps
 5b087992-9c30-4434-acb3-a12ee6f207b3,Clock of Omens,M13,202,5d0f4665-aa10-4251-b590-129b59274fb3,4,,Artifact,,Ryan Yee
 5b08b0a6-c94e-4407-8a24-c8202497b5f2,Brightstone Ritual,ONS,191,08e90e85-4103-4acb-a8a7-e1329b460aa7,1,R,Instant,Cornice retro,Wayne England
 5b092685-b0c8-4977-a86a-a167f79eb6b2,Plague Reaver,CMR,652,eef50ef8-958b-4f5c-b261-16926d9fe672,3,B,Creature — Beast,Extended art,Nicholas Gregory
@@ -13921,6 +13938,7 @@ id,name,set,cn,oid,cmc,ci,type,tr,artist
 5d928e0d-a586-4de1-a469-0591122659fa,Open the Way,SOC,280,e07297c7-83bc-4162-bbb1-362bc737efe0,2,G,Sorcery,,Livia Prima
 5d951e0f-3f20-4c1c-ba5a-8cd17dfe5f0b,Mycosynth Wellspring,SLD,1435,9ec43ec6-b625-4be8-8f79-3679e6657dbc,2,,Artifact,Borderless · Invertita,Signalnoise
 5d964629-6d1d-4253-ac23-92f2199323b4,Life's Legacy,M15,183,cb7baa46-7963-4d45-9a6e-e3c34db3c0e6,2,G,Sorcery,,Howard Lyon
+5d98073e-2828-4365-a8d6-f631aac0cca9,The Astonishing Ant-Man,MSH,204,6c7e4e51-099a-4398-a4b7-e2f0ddd36429,2,GU,Legendary Creature — Human Scientist Hero,Universesbeyond,Randy Gallegos
 5d98101f-e32a-4a4a-a649-faa920d111ee,Mystical Tutor,MIR,80,fb81f95c-70f8-4eb7-8d15-15d0ae23ec03,1,U,Instant,Cornice retro,David O'Connor
 5d9a853f-a076-4547-8901-169029577b5f,"Vazal, the Compleat",CMB1,85,6d69c0be-0fe0-4503-80b9-0365cb6aed41,6,G,Legendary Artifact Creature — Phyrexian,Playtest,Damian Tedrow
 5d9ecba0-3d9d-4383-a45c-103300442799,Tidal Surge,P02,56,be738992-77fe-498d-b219-e5da4ce5bf07,2,U,Sorcery,Cornice retro,Phil Foglio
@@ -14745,6 +14763,7 @@ id,name,set,cn,oid,cmc,ci,type,tr,artist
 62ef2f37-b8ad-47ad-89ca-d6abcb7ff21b,Illusionary Mask,LEA,249,05ac866d-0405-4d25-986a-c10fcfc097e6,2,,Artifact,Cornice retro,Amy Weber
 62ef854d-ec9e-443d-a4ba-4b2875ed3fe7,Fabled Passage,MSC,242,0c85b8f7-0bd0-4680-9ec5-d4b110460a54,0,,Land,Surge foil · Universesbeyond,Mintautas Šukys
 62f20d75-cfe5-427b-92d3-35c7e77db0d5,Archmage Emeritus,TDC,145,8305d576-21d8-4ce7-8eda-a7cd9793aca5,4,U,Creature — Human Wizard,,Caio Monteiro
+62f5c675-b629-45ec-907c-36594f5fe54a,Furnace Dragon,DST,62,13d92af9-a6e2-4847-b2e9-179fe0cc840e,9,R,Creature — Dragon,,Matthew D. Wilson
 62f787e3-b09b-4319-a789-04c17cb73b04,Interplanar Tunnel,OPC2,2,7812174b-2dc1-43e8-b98f-639905e20ab7,0,,Phenomenon,,Chuck Lukacs
 62f96e43-aebd-4de2-969a-37cd1d62f127,Contract from Below,LEB,97,9e0ed4b0-28b5-44be-ab83-f1e8eb07138d,1,B,Sorcery,Cornice retro,Douglas Shuler
 62ff1d33-e35a-4c7c-b2ba-207cf72ae5d4,Azorius Signet,MM3,215,e018773f-95b3-49a3-9674-6f04ddef2092,2,UW,Artifact,,Raoul Vitale
@@ -15946,6 +15965,7 @@ id,name,set,cn,oid,cmc,ci,type,tr,artist
 6b26c05b-f166-40ab-9693-2129b4bf75e9,Ascend from Avernus,CLB,5,451e8ece-7389-4d52-8bc9-450cb5e53e6a,3,W,Sorcery,,Bruce Brenneise
 6b2eb4e6-4ce1-4f72-9b3d-b6a44b22bd2e,Seismic Assault,UMA,146,8ad4f2fe-6d98-4279-a331-3817d40ae46d,3,R,Enchantment,,Adam Paquette
 6b30090a-17b1-4e4d-a70c-bd232b5b3316,Unnatural Growth,MAR,84,7324abaa-48da-439d-9339-b0ea5eea612e,5,G,Enchantment,Borderless · Enchantment · Invertita,Alex Ross
+6b362e9b-8d25-405e-b70e-f3c9533627a7,Plains,ZEN,231,bc71ebf6-2056-41f7-be35-b2e5c34afa99,0,W,Basic Land — Plains,Full art,Jung Park
 6b36c4f5-5eff-4b46-9671-9a038d4d1788,Battle of Wits,SLD,1446,9b544415-841d-4038-841b-efb0cede5c24,5,U,Enchantment,Borderless · Invertita · Universesbeyond,Anna Pavleeva
 6b379c56-6b79-4852-ad77-31f45181948d,Sokenzan,OHOP,36,c09d304a-87d0-4a2a-bcb2-e81341b2dbf2,0,,Plane — Kamigawa,,Brian Snõddy
 6b37e39c-8aa4-4938-a492-7dac5de98dfb,Tangle,INV,213,f627e125-15af-4e53-b34e-82b60e4ec87b,2,G,Instant,Cornice retro,John Avon
@@ -19976,6 +19996,7 @@ id,name,set,cn,oid,cmc,ci,type,tr,artist
 8659b228-67e9-4cf6-be90-810d0393720a,Sarinth Greatwurm,BRO,358,5b5b9390-bb3a-4f71-809a-cfe2a6566b59,6,GR,Creature — Wurm,Extended art,Jesper Ejsing
 865ac36f-4c61-468b-a2ed-ed2d1bbbf4e3,Malakir Bloodwitch,ZEN,100,870e199e-1d54-44ec-8e24-f24af93ae9c5,5,B,Creature — Vampire Shaman,,Shelly Wan
 865bb1d3-5b7d-40e9-87cc-96be9524a105,Lava Dart,JUD,94,e48891e3-30a2-4fc8-a858-cec33c6e4ab5,1,R,Instant,Cornice retro,Darrell Riche
+865d90ee-c436-47b0-a77b-d77043b9fe36,Foe-Razer Regent,PTKDF,187,e7dd3e2c-34a5-4097-b6d1-2ccd097fe57f,7,G,Creature — Dragon,Instore,Svetlin Velinov
 865e267d-450c-4eeb-b61d-bd0ec5d8534a,Adorned Pouncer,HOU,2,80b8ee3d-4174-4f47-a533-a3db1e703382,2,W,Creature — Cat,,Slawomir Maniak
 865e5cdd-566c-4bed-a392-583b71ec2718,Stormscape Familiar,TSB,32,a8f5a11f-3291-4ee9-a96d-4fa38af14932,2,U,Creature — Bird,Cornice retro,Heather Hudson
 866400d8-c94b-4b1a-ba5a-20f9d92476db,"Ardbert, Warrior of Darkness",FIC,164,a9243760-b9b1-4d43-8550-3528b5571dae,3,BW,Legendary Creature — Spirit Warrior,Extended art · Ffxiv · Universesbeyond,Thanh Tuấn
@@ -20546,6 +20567,7 @@ id,name,set,cn,oid,cmc,ci,type,tr,artist
 8a08f237-fc13-475f-860f-011dfa4a1a67,Nazgûl Battle-Mace,LTC,510,1ea3ba2d-e88f-4879-92f2-681637094b45,5,,Artifact — Equipment,Borderless · Invertita · Universesbeyond,Campbell White
 8a0d3d7a-6f6f-472e-bd4e-12d9c36b3b16,Combustible Gearhulk,SCD,128,3494a575-f68e-4e78-9f6b-142cd8a0edea,6,R,Artifact Creature — Construct,,Daarken
 8a12b4f7-8f6b-4a3c-9114-825e1b2099a0,"Yavimaya, Cradle of Growth",M3C,409,8dd5f5af-d2d8-4356-8617-8381081b930c,0,,Legendary Land,Ripple foil,Sarah Finnigan
+8a136975-e513-4c50-9d4a-855d03630470,Plains,P02,152,bc71ebf6-2056-41f7-be35-b2e5c34afa99,0,W,Basic Land — Plains,Cornice retro,Fred Fields
 8a139398-4d42-4715-8a5a-c446bf665a2e,Mizzix's Mastery,FCA,41,40362fe0-a1a9-4d76-8c35-eac474b91af5,4,R,Sorcery,Borderless · Invertita · Full art,Toshitaka Matsuda
 8a15e31c-b208-4a52-b450-c058a75da9f7,Liliana Vess,M11,102,a6c05941-2cfb-4dac-a7c0-ab808187eb7c,5,B,Legendary Planeswalker — Liliana,,Aleksi Briclot
 8a1dff82-de5c-4b1d-b87f-6ddb4551f820,Psionic Blast,2ED,75,7f221ad6-7ec4-483d-a6b5-1456c95c1cad,3,U,Instant,Cornice retro,Douglas Shuler
@@ -20800,6 +20822,7 @@ id,name,set,cn,oid,cmc,ci,type,tr,artist
 8bdb0349-a759-473e-a192-7ca85ef8e515,Mother of Runes,SLD,296,60433b48-d27f-413c-905c-43839b1943f1,1,W,Creature — Human Cleric,Borderless · Invertita,"Ejiwa ""Edge"" Ebenebe"
 8bdb2883-3cfd-4fb0-9f99-6a57277f7fe4,Goblin Chainwhirler,DOM,129,0342b085-be20-475a-bc38-59b9cb6012e8,3,R,Creature — Goblin Warrior,,Svetlin Velinov
 8bdceec0-0950-4d52-86fc-d0f04e8487ce,Bottle-Cap Blast,PIP,55,e9c78601-4bec-4d16-8fd9-88c6053bd9c4,5,R,Instant,Universesbeyond,Liiga Smilshkalne
+8bdd99c6-d0f1-4922-ada8-0c4566860e15,Cruel Calculations,FRA,336,69b96fe5-9733-4b43-bd66-075742e142d9,3,U,Sorcery,Borderless · Showcase,Francis Tneh
 8bde5feb-e58a-41e4-bdfd-b302bc5b0f87,"Chiss-Goria, Forge Tyrant",ONC,35,3f4d1ae1-d5c6-4afb-94c8-8e0ae4891501,9,R,Legendary Creature — Dragon,Extended art,Svetlin Velinov
 8be01b8d-e0ef-44d1-ac97-39bb5a0e76be,Spawn of Mayhem,RNA,85,6a290adf-7b75-451e-bb79-9c13e10b38aa,4,B,Creature — Demon,,Victor Adame Minguez
 8be0a06b-c2b6-4b78-9b14-9d854736c251,Talisman of Hierarchy,DRC,142,b693c3de-2eaf-4850-b405-e79d00adefda,2,BW,Artifact,,Lindsey Look
@@ -21912,6 +21935,7 @@ id,name,set,cn,oid,cmc,ci,type,tr,artist
 933be7f9-9bfe-45cf-9dfc-60f72cd58db1,Plains,WC04,jn332,bc71ebf6-2056-41f7-be35-b2e5c34afa99,0,W,Basic Land — Plains,,Matthew Mitchell
 933c4a54-5c3a-496b-aa35-edf791155d8d,Cosmic Intervention,KHC,3,cddccc2a-a76e-48b3-b4dd-dfeab89e1619,4,W,Instant,,Alexander Mokhov
 933eadc8-b963-4c23-b27d-84f1d84ba2ef,Giant Growth,CED,198,5748ebf1-24e3-499d-ab7c-c2cebd462a24,1,G,Instant,Cornice retro,Sandra Everingham
+933fc802-9ed8-44c3-8fc1-cab966afc592,Skyclave Apparition,M3C,172,d90af00a-d322-4265-9954-7b1e80702e18,3,W,Creature — Kor Spirit,Ripple foil,Donato Giancola
 9341ed06-53db-4604-b60a-3ea9129afbc2,The Ozolith,IKO,237,1946ded1-5f53-409f-b0a6-5433bb0357d2,1,,Legendary Artifact,,Sam Burley
 9342052f-6b6b-40b9-bbc9-7ba3e8365fe1,Ogre Slumlord,JMP,260,0a5e3748-2e58-4e53-9653-8af4e21cf223,5,B,Creature — Ogre Rogue,,Trevor Claxton
 93434305-9f80-4d76-9c3c-001264cef10b,Sakura-Tribe Elder,PLST,C18-160,e3afc704-220f-498f-9eaa-0821b17dc24c,2,G,Creature — Snake Shaman,,Carl Critchlow
@@ -22057,6 +22081,7 @@ id,name,set,cn,oid,cmc,ci,type,tr,artist
 943baea8-b173-4863-a3ab-dd217d483cd9,Reverse Damage,LEA,35,eaaf7c30-f463-4115-a40e-7dc717063413,3,W,Instant,Cornice retro,Dameon Willich
 943be0ee-cab1-4678-9ee0-960919ed519e,Cream of the Crop,ECC,102,b61a87e3-dc98-4db9-abed-b47b677d81ab,2,G,Enchantment,Enchantment,Howard Lyon
 943c3b7d-d6f2-41ce-9980-d54827c6f26b,Arch of Orazca,PRIX,185p,3bb518ff-399b-4ce7-b9ad-a1d563dd7792,0,,Land,Setpromo · Promopack · Stamped,Titus Lunter
+943dd58e-f627-48f4-b332-80fe1b4344c8,Invoke Despair,PNEO,101p,f9ee4c80-20fb-4322-be02-1c78d37d7a99,5,B,Sorcery,Stamped · Promopack,Olivier Bernard
 9443c31e-9f36-44ef-bc59-6d1d3a5499bb,Swords to Plowshares,WOC,78,b1544f21-7e98-461b-aed5-e748b0168c52,1,W,Instant,,Jesper Ejsing
 94449d88-2df4-4850-8ffa-d6d193835dda,The Cloning of Shredder,TMT,60,bd768e8f-8f04-487e-85e9-2828d6fd8745,6,B,Enchantment — Saga,Enchantment · Universesbeyond,Chris Seaman
 9445d57a-da77-4456-9e69-c898c4d57853,Bloodbraid Elf,TSR,372,3f0c9466-5ab9-4205-a84f-b4b27b5a678e,4,GR,Creature — Elf Berserker,Cornice retro,Dominick Domingo
@@ -22352,6 +22377,7 @@ id,name,set,cn,oid,cmc,ci,type,tr,artist
 962273bb-2186-4e33-99c5-65eedc4a93e9,Wild Ricochet,M14,162,8c35fd11-be45-4984-bd83-6e4f3fbc47a9,4,R,Instant,,Dan Murayama Scott
 9622e597-dc7c-4198-9ce5-4df53bb0c96c,Virtue of Loyalty // Ardenvale Fealty,WOE,277,f61f4307-4eec-476a-97e5-d4d3da2b54c3,5,W,Enchantment // Instant — Adventure,Showcase,Keith Garletts
 962552a1-ec34-49e2-a23d-85dfb405d5e0,Tarnation Vista,BIG,30,b0be3f25-edb1-4299-959c-9aad909730ca,0,,Land,,Alayna Danner
+9625911f-1dd3-4044-ac06-3c0c3198b6fd,Prairie Stream,BFZ,241,5330e24a-8568-446e-840a-594cd08bd1bc,0,UW,Land — Plains Island,,Adam Paquette
 962a16bb-516c-4e74-b8dd-edd4c63c5fff,Magus of the Coffers,C14,148,23dd895c-92bd-4af0-8b1a-7d76ca49178f,5,B,Creature — Human Wizard,,Don Hazeltine
 9634bcc5-77bc-4a87-99e2-33f09fca13d1,Unsettled Mariner,PLST,MH1-216,7e4d1ce3-92f0-4acc-962b-8073d41d3673,2,UW,Creature — Shapeshifter,,John Stanko
 9636bb2a-0d7f-42d7-9757-15508baefb45,Llanowar Elves,PTC,bl261,68954295-54e3-4303-a6bc-fc4547a4e3a3,1,G,Creature — Elf Druid,Cornice retro,Anson Maddocks
@@ -22833,6 +22859,7 @@ id,name,set,cn,oid,cmc,ci,type,tr,artist
 9955d172-0b24-4c61-9dee-c935a1f26da2,"Shabraz, the Skyshark",C20,14,7599fe9a-b6a5-491b-a308-aef3bf1e9daf,5,UW,Legendary Creature — Shark Bird,,Paul Scott Canavan
 995938ee-3ba7-42c9-9e0f-76b4a105f55e,Tireless Provisioner,LTC,262,ab8d5f5c-1976-4f77-8ed2-8d28ee666741,3,G,Creature — Elf Scout,Universesbeyond,Wangjie Li
 995b58e6-5c69-4fdf-9c41-61cef7a610c4,Plague Rats,LEB,122,16cf1cf9-6900-406c-a5b4-0e5750f530e0,3,B,Creature — Rat,Cornice retro,Anson Maddocks
+995d44ca-626d-4c95-97af-ee53fa8baaf0,Choked Estuary,SOI,270,d473b507-8c33-4118-bc10-b0a268776074,0,BU,Land,,Vincent Proce
 9962cf82-a8ed-4984-adeb-b08b7c54751b,Goblin Rabblemaster,J25,558,24661b81-6bee-4ad8-b3ab-53cb65005c51,3,R,Creature — Goblin Warrior,,Svetlin Velinov
 9964d8d8-dc97-4e5f-9f52-173f7e2c37fd,Ivory Cup,LEA,251,8e2017c3-057d-4e30-bd60-f486fddbc6ca,1,,Artifact,Cornice retro,Anson Maddocks
 996a81ae-0c2d-4e74-b018-5f0ec0fcfbd3,Lightning Bolt,30A,454,4457ed35-7c10-48c8-9776-456485fdf070,1,R,Instant,Cornice retro,Christopher Rush
@@ -23513,6 +23540,7 @@ id,name,set,cn,oid,cmc,ci,type,tr,artist
 9dd3c43f-c5ff-42ee-a220-82aa7aef88e7,Mountain Goat,SLD,737,031cd561-d9b1-4a0e-bc38-bc09e80563c3,1,R,Creature — Goat,Sldbonus,John Darnielle
 9dd522dd-a894-496e-9d31-68583dba7ecc,Peace in Our Time,TRK,27,b19ce6f2-7778-4779-8173-973eb7ee0b02,4,W,Enchantment,Enchantment,Elizabeth Peiró
 9dd53110-bb42-4c42-851f-d2688c7c17a2,Sword of Vengeance,PLST,M11-216,e366afb3-c447-4bde-b358-41c8568142d5,3,,Artifact — Equipment,,Dan Murayama Scott
+9dd5c140-dbde-4d2a-b957-e832f759f073,Reverend Mother Jessica,SLD,2913,eb947d87-fa06-438c-93d2-7d681468b2f1,3,U,Legendary Creature — Human Noble Advisor,Borderless · Invertita · Universesbeyond,Jodie Muir
 9dd62003-e345-48b6-9f93-fc111924c318,Rain of Gore,DIS,126,d12b4b66-9453-4494-9547-c737f48277ed,2,BR,Enchantment,,Fred Hooper
 9dd6a230-6bc0-499c-b7fd-4aaa2569f98f,Deep Water,DRK,23,cf9ef041-5396-4f18-8233-42d667db0888,2,U,Enchantment,Cornice retro,Jeff A. Menges
 9dd8b16f-3dfd-4e04-a2e9-ec87d0e007c9,Greater Good,MSC,174,dc0593c2-ccb4-4648-a592-c5bcd121dc72,4,G,Enchantment,Enchantment · Surge foil · Universesbeyond,Eli Minaya
@@ -24316,6 +24344,7 @@ a320b73c-408a-4dc5-bfc9-3d2717a21397,Spectral Adversary,MID,341,0de4171e-5908-40
 a320e0f4-bcc9-4bfa-8e05-b62f9752c01c,Tahngarth,PVAN,108,9abcb851-e4ca-4e7e-8e42-b50ff3c49aa5,0,,Vanguard,Instore · Cornice retro,Pete Venters
 a32202c0-2572-42f2-b54c-7654914e5729,Rhythm of the Wild,SLD,1740,acfa77fd-3610-4f12-9c3c-bd860ce91700,3,GR,Enchantment,Borderless · Invertita · Universesbeyond,Anna Podedworna
 a325da33-dd35-4136-9c69-73df82c56fd1,Harrow,C20,174,705509e9-a034-4a5a-9c65-66f58748b8a2,3,G,Instant,,Rob Alexander
+a3262c7f-4fdf-4648-ba59-9279c75d222d,Canopy Vista,BFZ,234,dcb7e046-f01b-497c-88e5-57794eb30ce5,0,GW,Land — Forest Plains,,Adam Paquette
 a326979d-3620-4f7b-999c-b827ff725b16,Kami of the Crescent Moon,SLD,260,38cfe4a0-6ead-435b-9f86-928205c0a52c,2,U,Legendary Creature — Spirit,Borderless · Invertita,JungShan
 a328a93a-e720-46d5-a190-cc65d1c90cea,Conclave Mentor,M21,216,a2fe5937-212c-4e71-8d6e-f408b38100aa,2,GW,Creature — Centaur Cleric,,Raoul Vitale
 a3298519-379f-4531-ac5b-44836861256f,Skycat Sovereign,PIKO,207p,84adce5c-39c7-425e-b163-4a1a3977364b,2,UW,Creature — Elemental Cat,Promopack · Stamped,Slawomir Maniak
@@ -25978,6 +26007,7 @@ ae113258-288f-47d5-8f79-e2e51b6326de,Flameshadow Conjuring,MOC,280,343460ea-7999
 ae14acde-8a5c-4f0e-8e68-b799a363b9f7,Opposition,DMR,62,bf0b252d-1295-44e4-bac3-113b5732a2a9,4,U,Enchantment,,Todd Lockwood
 ae154e64-f626-45fb-bd52-840c1c27b2d3,Voldaren Epicure,VOW,182,cef82674-1f61-407b-801b-a76a3803e598,1,R,Creature — Vampire,,Martina Fačková
 ae155ee2-008f-4dc6-82bf-476be7baa224,"Archangel Avacyn // Avacyn, the Purifier",SOI,5,432b37a5-d32a-4b78-91ab-860aa026b7cc,5,RW,Legendary Creature — Angel // Legendary Creature — Angel,Sunmoondfc,James Ryman
+ae15a495-e08e-41a4-bb59-893876697d12,Nightscape Familiar,WC02,cr48,57296ea3-3c0d-49b7-bc08-0d0d8414e9ad,2,B,Creature — Zombie,Cornice retro,Jeff Easley
 ae16c7da-912c-4d66-b1e7-17480cd3af99,Undergrowth Stadium,CMM,435,7c69f718-acc8-4851-8e5d-0cbaaa86192c,0,BG,Land,,Yeong-Hao Han
 ae1a2785-315b-4b37-aa82-acff528cfb81,Transcendent Dragon,TDC,62,e83a629e-2d74-48e2-ad4d-f390067cc51a,6,U,Creature — Dragon,Extended art,Diego Gisbert
 ae1a83c2-2d44-41ed-813f-f05c44b087f3,Dockside Extortionist,PLST,2X2-107,697bcfe1-ecbf-42a1-bfc7-0766d48ca56b,2,R,Creature — Goblin Pirate,,Lie Setiawan
@@ -26497,6 +26527,7 @@ b1a727d6-8767-4a12-86d5-19bbea31f78d,Privileged Position,GK1,116,abd62af0-c17d-4
 b1a9682c-ecca-4caa-9e5a-17874167082b,Sylvan Library,4ED,273,92eed395-62ca-4293-882b-8565c40daab5,2,G,Enchantment,Cornice retro,Harold McNeill
 b1aaa7b0-1cac-4a92-b880-7ef1ac00618f,Path of Ancestry,MBC,80,b473e293-59e3-4e04-acf2-622604aeb25f,0,,Land,,Alayna Danner
 b1ad91db-5f16-4392-baf1-f8400ec11e0a,Call the Spirit Dragons,TDM,174,3ceb23f5-abb1-4569-a1e4-1eed9a9babcf,5,BGRUW,Enchantment,Enchantment,Liiga Smilshkalne
+b1b19949-90c9-46f1-85d4-d6eda0b7977e,Vorrac Battlehorns,MRD,271,89750d72-d1c0-4c8a-aa72-fdd48570aa92,2,,Artifact — Equipment,,David Martin
 b1b1cedb-9778-4403-b189-aa396df29f2c,Hedron Fields of Agadeem,OPC2,19,1f7daaf2-3206-4f52-928a-f5116b782367,0,,Plane — Zendikar,,Vincent Proce
 b1b2c4bd-2397-4ebd-b4fb-3b3e9c6c7dec,Sleeper Agent,USG,159,627c9546-85b0-4b4d-93c6-e2ca8c3adf4f,1,B,Creature — Phyrexian Minion,Cornice retro,Randy Gallegos
 b1b2f459-8878-4008-9c40-46f706d6872a,Plains,PELP,4,bc71ebf6-2056-41f7-be35-b2e5c34afa99,0,W,Basic Land — Plains,Event · Cornice retro,Mike Ploog
@@ -27548,6 +27579,7 @@ b8859cf0-e4c3-4044-9674-d0703646d72e,Thoughtlace,2ED,83,6452b6a6-6235-46a3-a712-
 b88a4943-bd1b-4d10-9cd3-b2ab91b25c10,Return of the Wildspeaker,ELD,172,2b76f9e9-cd28-4eaf-8674-215c34263f96,5,G,Instant,,Chris Rallis
 b88c530a-abc3-4cc4-8a48-5b76e1504a3c,Steely Resolve,ONS,286,48c127f0-2857-4c36-97bc-1291b6fe4a82,2,G,Enchantment,Cornice retro,Greg Staples
 b88ca71b-de1f-497c-b094-8fe954cf8223,Myth Unbound,C18,32,83e047ac-aaa9-4bd8-9ea0-49761d39139c,3,G,Enchantment,,Alexander Forssberg
+b88f7970-ccde-499a-ae68-eb74dd6c2639,Veinwitch Coven,OTC,151,ab478ac9-af59-4df1-afef-5e9806c06643,3,B,Creature — Vampire Warlock,,Caio Monteiro
 b89329f2-d386-40a7-9098-6d80beeb8843,Swarmyard,TSR,284,4b508087-99da-4eb1-8b12-29162f2ec85d,0,,Land,,Thomas M. Baxa
 b893ab56-44a6-4b3c-bb3e-6deec298cbce,Cloud Key,FUT,160,2a838818-d590-4374-9a63-d9e6381a0f0d,3,,Artifact,,Trevor Hairsine
 b894acd5-818b-4ac5-bbf8-47db2ed9a825,Sunglasses of Urza,2ED,272,eea64b1f-d6a9-4f72-8612-efab4b124b63,3,,Artifact,Cornice retro,Dan Frazier
@@ -27733,6 +27765,7 @@ b9c11061-bb34-4904-b9f1-ea106b517bbe,"Adrix and Nev, Twincasters",MKC,198,12a6ca
 b9c44bba-5eaa-41a6-a11a-0bc8fb751ad8,Dingus Egg,4ED,315,1973f1e9-aa14-49dc-bafe-be17b30ba288,4,,Artifact,Cornice retro,Dan Frazier
 b9c4569b-d9f7-4428-9319-d99202ded9da,Rush of Dread,POTJ,104p,0dfe6ec6-a0df-41c8-90dd-1ddf0417700a,3,B,Sorcery,Promopack · Stamped,Chris Seaman
 b9c7b02d-ac45-45b1-9f1b-2dbd2b5c3cdc,Dungeon Descent,AFR,352,f086a63c-0c62-4674-bd27-82e7aed12b1a,0,,Land,Showcase,Ralph Horsley
+b9c9691b-bee8-4251-8275-5f6ba14a8ecd,Thran Forge,WTH,159,cb4414a6-27d0-4922-938b-391283535f24,3,,Artifact,Cornice retro,Mark Poole
 b9c99aac-6ec8-4cf8-8fdd-d5bbcff44549,Shamanic Revelation,PFRF,138p,d1d171de-1c6d-4fb9-817a-9c689c709f3d,5,G,Sorcery,Setpromo · Promopack · Stamped,Cynthia Sheppard
 b9ca2810-3c1b-43cf-af1e-078015bf3492,Deadly Tempest,C15,19,b5516bc9-ec8d-4323-8748-96c49d7d0622,6,B,Sorcery,,Cliff Childs
 b9cee910-a026-4db1-a170-19fbc1247aca,Lifeforce,4BB,257,07ae1fe5-5c3e-4d94-b809-8defd2ef44e3,2,G,Enchantment,Cornice retro,Dameon Willich
@@ -27939,6 +27972,7 @@ bafbd034-c8a0-4798-a680-555c13bdd251,Brand,USG,176,eec7500b-418d-4387-beb2-d53e0
 bafd4914-71e9-436e-acd7-9e2d17769044,Four Knocks,WHO,340,64fe83b1-5aae-4433-82c3-a11c8c83137e,3,W,Enchantment,Extended art · Universesbeyond,Darren Tan
 bafe3253-feed-4cb9-a13c-9a9105462a8b,"Boseiju, Who Shelters All",LTC,359,36937483-30cb-449a-8028-75017a124922,0,,Legendary Land,Borderless · Invertita · Universesbeyond,Jeremy Paillotin
 bb003613-75de-487d-99be-782fdde9b739,Swamp,WC98,bs340,56719f6a-1a6c-4c0a-8d21-18f7d7350b68,0,B,Basic Land — Swamp,Cornice retro,Brom
+bb008ff0-d66d-4c54-9905-4c4307f5e4d1,Genesis Hydra,C20,172,4345c359-b9d6-43c8-997f-e00746e6e318,2,G,Creature — Plant Hydra,,Peter Mohrbacher
 bb041949-135d-40d9-a4ec-9cf5382d15a2,Swamp,PSAL,E59,56719f6a-1a6c-4c0a-8d21-18f7d7350b68,0,B,Basic Land — Swamp,Mediainsert,John Avon
 bb09a5bb-9730-43cd-8dea-3842634c9983,Rain of Daggers,P02,85,e2048201-6dc9-4cf5-916f-1d867ae8dbdd,6,B,Sorcery,Cornice retro,Melissa A. Benson
 bb0a0d33-8862-433b-a078-82472e5f9af0,Gideon's Avenger,M12,17,5ca79852-d90d-47b0-8427-4da90779e205,3,W,Creature — Human Soldier,,Randy Gallegos
@@ -28076,6 +28110,7 @@ bbf5e27b-b1ab-470c-8204-146032e26b5b,Evacuation,C16,91,fdd94383-b573-439a-8e1c-9
 bbf69bc5-8ee3-4b17-a3b1-51e35dd2d0dc,Island,USG,336,b2c6aa39-2d2a-459c-a555-fb48ba993373,0,U,Basic Land — Island,Cornice retro,Donato Giancola
 bbf9572d-6359-4570-833b-bf3bba4f6162,Evercoat Ursine,BLC,64,65c32889-3d70-449f-af76-05385c78c5a9,5,G,Creature — Elemental Bear,Extended art,Allen Douglas
 bbfb3591-1f81-4576-828b-fd00fea599dd,Fellwar Stone,ECC,141,95560508-7ac9-4be9-8a3f-3c7d5b52807b,2,,Artifact,,John Avon
+bbff85a6-a51b-424e-a86b-da52c9b3a9da,Pure Reflection,INV,27,fee53820-a17c-4f34-9971-581bf8e12fd6,3,W,Enchantment,Cornice retro,Scott M. Fischer
 bc010302-e715-4946-89eb-a214e0b836ba,"Aminatou, the Fateshifter",2X2,169,3a30089d-cd2d-49be-9b06-7a2454117692,3,BUW,Legendary Planeswalker — Aminatou,,Seb McKinnon
 bc0331b2-7a5b-46f5-9698-f185431ca711,Propaganda,AFC,91,ea9709b6-4c37-4d5a-b04d-cd4c42e4f9dd,3,U,Enchantment,,Clint Cearley
 bc068891-c251-4eee-b5ca-342d9df33bdc,Game Plan,BBD,35,02746b0e-3ef9-46c0-9517-6c52c2905d0b,6,U,Sorcery,,Seb McKinnon
@@ -28858,6 +28893,7 @@ c100a22c-bf34-42b7-9339-4733698c0935,Prowler's Helm,THS,219,603ef53f-6191-4229-b
 c102220d-9d6a-4946-b47f-3d3ff67a20dd,"Niv-Mizzet, Parun",PGRN,192p,33666a98-812f-4892-9f8d-33e0cbecc340,6,RU,Legendary Creature — Dragon Wizard,Setpromo · Promopack · Stamped,Svetlin Velinov
 c103c4d8-5a3c-443b-9caf-f41f8b61e73f,Fierce Guardianship,CMM,694,d09c9cba-fdd2-479b-ad5d-d05181c3e3f9,3,U,Instant,Borderless · Invertita · Full art,Randy Gallegos
 c103ed69-b73b-4789-a28d-1fd071bc9029,Swamp,P02,159,56719f6a-1a6c-4c0a-8d21-18f7d7350b68,0,B,Basic Land — Swamp,Cornice retro,Susan Van Camp
+c10525b5-067c-4a30-a069-875f11f2ff19,Bootleggers' Stash,BLC,207,d1deba03-b26a-4a0d-b242-24bb3a3f9ea6,6,G,Artifact,,Anastasia Ovchinnikova
 c10cf58b-e01e-413e-979b-c6fe9e93100b,Forest,2XM,382,b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6,0,G,Basic Land — Forest,Full art,Noah Bradley
 c1141dbf-c342-4352-a038-5995ab0275bb,Kismet,4BB,33,81fdd1c4-d43b-4f8b-8712-7c2bf45a3e0b,4,W,Enchantment,Cornice retro,Kaja Foglio
 c11b64cb-6e7e-4ad9-8f65-e21c03f8d488,One with Nature,PLST,SCG-125,e48d3de9-a5e0-4a69-8377-9e3ad5fc5b77,1,G,Enchantment — Aura,Cornice retro,Daren Bader
@@ -29468,6 +29504,7 @@ c4f5a9d8-80b9-4765-adb2-10d53baaacb0,Junk Diver,UDS,132,08c595da-9305-42a9-b72f-
 c4f62b7f-bdf2-43ca-a869-3ac7afaea39f,Jade Monolith,30A,546,1e105ab7-fb10-4cfd-ac2f-5e11488cf1b0,4,,Artifact,Cornice retro,Anson Maddocks
 c4f9e9fc-8b89-40ee-9b20-10e4a23e6333,Mesa Enchantress,DSC,68,8f4b8a19-72f4-48ed-ac05-62a7c7525797,3,W,Creature — Human Druid,,Eelis Kyttanen
 c4fa2d18-9105-4f5d-acac-464c3dbb782c,Nova Hellkite // Nova Hellkite,AEOE,40,5fade120-3ccf-439d-b59a-ed4bded94364,0,,Card // Card,Borderless · Invertita,Micha Huigen
+c4fd0ea3-4134-4f7d-a0c8-01c49bacfcfc,Chlorophant,ODY,234,ad80d9a8-187f-4ecf-94be-e23ac3a57179,3,G,Creature — Elemental,Cornice retro,John Avon
 c4fd9047-df91-4d82-be00-c623acae0f01,"Vito, Fanatic of Aclazotz",LCI,243,9768d43b-8b3f-4d03-ac1b-e603af832875,4,BW,Legendary Creature — Vampire Demon,,Marta Nael
 c50640c8-4878-47f3-ae16-30a8c62f08be,"Tamiyo, Upriser Crowned",FRC,96,8e0f2e26-1e14-422a-aafe-e1da38ab10a3,6,RW,Legendary Creature — Moonfolk Warrior,Extended art,Johannes Voss
 c50b3d79-2361-4858-98b0-64d83c4f7f70,Swamp,NEO,297,56719f6a-1a6c-4c0a-8d21-18f7d7350b68,0,B,Basic Land — Swamp,Full art,Maiko Aoji
@@ -31469,6 +31506,7 @@ d1bf32c4-4f0d-4c50-b6e5-2e6a4456bd1d,Past in Flames,SS3,4,37a18736-5fe2-4897-809
 d1bf777a-a232-4504-afbb-13d2f79b4355,"Numot, the Devastator",PLC,160,1c6d4322-1588-4fc2-a60a-5b5e724638c5,6,RUW,Legendary Creature — Dragon,,Dan Dos Santos
 d1c038e6-2346-4544-bea1-b64098f63f23,Crackle with Power,STX,308,273f5483-b67e-4dd6-bba8-c0a047fa34d7,2,R,Sorcery,Extended art,Micah Epstein
 d1c403e6-03e1-4694-82eb-ed7186953c1e,Silent-Blade Oni,PCA,105,4f515250-0f1f-4fb7-aa75-b703b81ccd4a,7,BU,Creature — Demon Ninja,,Steve Prescott
+d1c46614-d8e1-4ab0-b226-d591c4df257a,Llanowar Elves,GN3,101,68954295-54e3-4303-a6bc-fc4547a4e3a3,1,G,Creature — Elf Druid,,Chris Rahn
 d1cbcd04-aabf-420e-9bc8-4270f78e25d7,Exploration,DMR,339,0c2841bb-038c-4fbf-8360-bc0a1522b58d,1,G,Enchantment,Cornice retro,Lindsey Look
 d1cf1ead-fe91-4328-89ab-6d0bc9ff6cbe,Cosmic Cube,MSH,245,0866a630-d962-4aa9-a15f-08b2947540ef,5,,Artifact,Universesbeyond,Justyna Dura
 d1cfc692-f994-4975-acae-4440e9e5857c,Disrupt Decorum,CLB,789,9b084cd4-cc21-4f3a-9ac5-1e1160a31aa6,4,R,Sorcery,,Sidharth Chaturvedi
@@ -32355,6 +32393,7 @@ d80eb098-5433-4b1e-aad5-0fd31bf598dd,"Mikokoro, Center of the Sea",DMC,217,a4580
 d80f6c3d-5eda-41a6-b9b2-4de6844af179,Expedition Map,SLD,7053,8fcf50cd-e6d0-4516-850f-d42ee75dcc3a,1,,Artifact,Borderless · Invertita · Sldbonus,Piotr Dura
 d8117e64-6e43-4aa8-90df-c5b21fbb9182,Summon: Primal Odin,FIN,365,032f59c3-9f47-4db3-a43c-065a99ed7efe,6,B,Enchantment Creature — Saga Knight,Borderless · Enchantment · Invertita,Tomohito
 d8122161-1608-4af4-9aca-7f22c2f746aa,Urza's Incubator,DMR,239,b380c04b-0bce-4328-8f0a-1425e48bee72,3,,Artifact,,Grzegorz Rutkowski
+d812b6f3-83f0-44c9-8583-eb97fd8fade8,Plains,TLA,292,bc71ebf6-2056-41f7-be35-b2e5c34afa99,0,W,Basic Land — Plains,Full art · Universesbeyond,Maojin Lee
 d8145805-daa8-43c0-9f22-e6829f6ed390,Grim Affliction,MM2,84,411ba1a2-30bb-4618-b874-6be0d996f07d,3,B,Instant,,Erica Yang
 d818c231-8d66-4024-91de-fe29f8622902,Taoist Hermit,PTK,150,960b1251-12af-4766-8df1-bb98e7e967f5,3,G,Creature — Human Mystic,Cornice retro,Wang Yuqun
 d81bace1-28d2-4429-ae8d-b867c202afbd,"Kozilek, the Broken Reality",MH3,382,39f4bf0e-47d5-4ae8-a504-71acda849850,9,,Legendary Creature — Eldrazi,Borderless · Invertita · Full art,Richard Whitters
@@ -33968,6 +34007,7 @@ e2c5c161-49c5-404d-bd8e-86e634222232,Hunting Velociraptor,REX,4,bca33fb6-cd37-42
 e2c812bb-19f8-4a22-bda9-f2a6233cf700,Altar of the Wretched // Wretched Bonemass,LCC,10,c551f007-9740-4a2a-8ef5-7be1a7afe14b,3,B,Artifact // Creature — Skeleton Horror,,Helge C. Balzer
 e2c9f463-d1cc-4f11-aad2-d4a4520aa978,Martyr's Cry,DRK,12,b636f17d-b54a-4a72-9a5e-ce13e7b4f00a,2,W,Sorcery,Cornice retro,Jeff A. Menges
 e2cbd578-4b3c-4de8-8418-0dd6f85972ae,Become Immense,TSR,358,40e5b83e-5f53-4b15-8bfd-c0c0b8355a6f,6,G,Instant,Cornice retro,Jaime Jones
+e2cc5d00-c8b8-4670-aee3-b14f40ffaefa,"Nin, the Pain Artist",CMD,213,ec439630-e18b-45f6-8034-2ecbea27772f,2,RU,Legendary Creature — Vedalken Wizard,,Brad Rigney
 e2cc6b86-9094-4f82-a5ea-1d8a06a4e013,The Rack,PTC,ll352sb,3d873e1d-4fac-42c4-bb31-77e76099e1ef,1,,Artifact,Cornice retro,Richard Thomas
 e2cf16f8-6e69-46b3-8453-1d1a2a5670e2,Training Grounds,ROE,91,8de3eabe-9a8f-4865-beef-a4888c081d39,1,U,Enchantment,,James Ryman
 e2d12882-f791-4b46-a08c-9c543319ac79,Lys Alana Huntmaster,DPA,73,3f3439e1-75ce-482d-881f-836492dca6e9,4,G,Creature — Elf Warrior,,Pete Venters
@@ -35486,6 +35526,7 @@ ed1985f4-f3e4-4ddd-bed9-a0566e411620,Geyadrone Dihada,MH2,367,e1105d84-86b5-44ef
 ed1adca8-9386-42b0-ac6b-699394ac7969,Gruul Signet,CLU,223,d36e0c9f-c025-4dfe-9644-9cad2461ce38,2,GR,Artifact,,Efrem Palacios
 ed1b6be2-b0bf-4fc7-b0ab-1e49c4bec87f,Vexing Devil,INR,313,b582e485-c024-47f0-ad6f-b918d32288ba,1,R,Creature — Devil,Borderless · Invertita,Andrey Kuzinskiy
 ed1c1121-593d-4780-a1d0-5fbd2c09a9f2,Stormsurge Kraken,C14,18,72bdc7ba-2906-436d-8405-6a8a3335fdae,5,U,Creature — Kraken,,Svetlin Velinov
+ed1f540f-0d51-4e32-a4f9-c8977834572a,Darksteel Juggernaut,SOM,150,4893a301-29a8-4a0e-845c-8ddb5cb8db25,5,,Artifact Creature — Juggernaut,,Randis Albion
 ed1f9061-4df3-4b3c-a8b1-1d62d354de4a,"Uro, Titan of Nature's Wrath",MB2,93,ee302659-59ed-4eef-babe-451b9ccf7f14,3,GU,Legendary Creature — Elder Giant,,Vincent Proce
 ed20fecf-dc1c-4d3c-8ddf-e91aab1e9b47,Northern Paladin,SUM,29,f5975294-508a-453e-893a-2fbea2487d17,4,W,Creature — Human Knight,Cornice retro,Douglas Shuler
 ed235727-7e60-4b37-8947-4b3613711c4d,Relic of Legends,FIC,354,4d9554de-c005-41ab-a941-39328ebff9de,3,,Artifact,Ffxiv · Surge foil · Universesbeyond,Russell Dongjun Lu
@@ -35757,6 +35798,7 @@ eec216e1-971b-490f-aba7-2d5bd5085023,Jennifer Walters // The Sensational She-Hul
 eec3b06b-d8c5-459c-aae5-3e51059cfdf1,Cemetery Puca,SHM,158,7e93ea61-bc16-4d22-a5e5-e6ba0f7ae14f,3,BU,Creature — Shapeshifter,,Omar Rayyan
 eec581b8-e509-420c-b142-afaa6dd06cc8,Dragon Arch,APC,135,fdf21a39-7392-49b1-b9c4-ee8122631cab,5,,Artifact,Cornice retro,Dana Knutson
 eec6d85e-6263-44b4-a91f-d51585c561c2,Chancellor of the Dross,NPH,54,8ce2a750-1137-4f8d-803c-9aac30db4193,7,B,Creature — Phyrexian Vampire,,Stephan Martiniere
+eec7dfd7-d7b2-44fa-b351-022a19fe81b8,Treacherous Pit-Dweller,AVR,121,899387c5-6781-485b-b8bc-aa89d3b97413,2,B,Creature — Demon,,Svetlin Velinov
 eecdd5a0-f4cf-42da-9570-84ab943e7025,Wheel of Fortune,FBB,185,a8abd966-de7b-46a3-8ac7-8747ab35653a,3,R,Sorcery,Cornice retro,Daniel Gelon
 eed14b5f-c23b-4651-9c58-28a88feb3641,"Delney, Streetwise Lookout",PMKM,12p,245d0ccf-87b6-460a-8b99-9e2079f2d375,3,W,Legendary Creature — Human Scout,Promopack · Stamped,Darren Tan
 eed1bd05-d085-4115-aa37-df4e7aef2e46,Mox Pearl,30A,260,824597b8-c89a-47ec-8526-7efc6e24ef0e,0,W,Artifact,,Dan Frazier
@@ -35950,6 +35992,7 @@ f033f980-ddc5-4dea-a682-5a823be99aa5,Poppet Stitcher // Poppet Factory,DBL,71,bc
 f0349a40-d7c9-429e-99d3-709883712c8c,Choose Your Champion,OARC,5★,f860665e-9410-4d68-ad41-c064cf209ad3,0,,Scheme,,Jim Nelson
 f037520e-2a44-4650-b7cb-c81d93d1418d,"Ayumi, the Last Visitor",SOK,122,12acd466-deb9-4e68-b75b-aed86680b917,5,G,Legendary Creature — Spirit,,rk post
 f038d13b-5ef6-46e0-b04c-9407a9fed754,Blasphemous Act,PLST,DRC-101,7a2484a9-04fd-41a0-8224-610c1c07ed10,9,R,Sorcery,,Daarken
+f03b5405-6016-405b-a504-a454731b9276,Lazotep Plating,WAR,59,ba0082fb-2d4c-489e-8140-93a6fa693fd0,2,U,Instant,,Yeong-Hao Han
 f03c1eb4-1f47-4b65-8d8d-4057fb6997e1,Their Number Is Legion,40K,63,8cd45064-2ad9-4247-902e-aefaf3bc1a43,4,B,Sorcery,Universesbeyond,Games Workshop
 f03c5d53-4b23-47fa-850b-04e82fe173d9,Skeletal Scrying,CNS,124,561c68d8-b727-48d8-a832-2e42d1345fac,1,B,Instant,,Bob Petillo
 f03db020-3f89-4cc4-81bd-b0aa191890b3,Carrion Ants,REN,51,87bc6be7-4734-4a11-806e-e9e4f5616fe0,4,B,Creature — Insect,Cornice retro,Richard Thomas
@@ -36145,6 +36188,7 @@ f17f95c0-1470-4282-ba26-4908ed36a557,Oversold Cemetery,DMR,309,ed4cd3a1-688b-4c0
 f182aa71-7609-49b5-9fe6-be74ef156205,"Liberator, Urza's Battlethopter",PBRO,237p,798a4a6f-7443-4e8e-afcb-0a694fdfcbb3,3,,Legendary Artifact Creature — Thopter,Promopack · Stamped,Ekaterina Burmak
 f183b2d3-961a-499a-aa04-595793f01edc,Treasure Vault,DRC,180,3c43efd6-b1a8-452c-ae20-9a936c3340ab,0,,Artifact Land,,Johannes Voss
 f185a734-a32a-4244-88e8-dabafbfd064f,"Nylea, God of the Hunt",THS,166,43674fdf-496f-42dc-8a0a-5c42a7c7d910,4,G,Legendary Enchantment Creature — God,Enchantment,Chris Rahn
+f1881823-524b-4cac-bf12-6053a1b6e3ab,Dark Deed,PW26,12,e98cd00c-b812-4c6a-81d4-e3f94b64fc58,2,B,Instant,Wizardsplaynetwork · Standardshowdown · Universesbeyond,Jason Smith
 f18ee3bf-9c22-4ff0-856e-e76024b06fe4,Emerald Medallion,CMA,217,d683024d-8fe7-4509-851b-7655fadc1de7,2,,Artifact,,Daniel Ljunggren
 f1907412-b771-4feb-bd3f-13739d812576,Feldon's Cane,PTC,shr50sb,9b884dfd-59f4-45c0-bf1e-6ad9f5b58895,1,,Artifact,Cornice retro,Mark Tedin
 f1933d08-07fe-45ea-9b60-d9afb98d5753,Dragon Tempest,IMA,125,b9bacb46-fd1d-459b-81c2-d7d08fe73848,2,R,Enchantment,,Willian Murai
@@ -36213,6 +36257,7 @@ f1ebe99d-4994-450e-9abb-f0bc3750f098,The Ancient One,LCI,319,6615f881-960c-4216-
 f1eccf27-c934-45fb-87ae-67006cd4e0ed,Pull from Tomorrow,AKH,65,b1a23235-3076-475c-a68a-db29cf2a9dba,2,U,Instant,,Sara Winters
 f1ee1e37-bde7-4208-8851-718f2ae1c540,Deadly Dispute,PIP,184,457af74a-02b3-4659-846d-63e482667f34,2,B,Instant,Universesbeyond,Torgeir Fjereide
 f1efd1dd-903c-47a0-b746-5571a3ea1755,Kalastria Highborn,WWK,59,77e319da-d782-4258-bf0e-626755e5adc9,2,B,Creature — Vampire Shaman,,D. Alexander Gregory
+f1f374f7-5d0c-4965-97f0-cfc80f22b039,Cathar Commando,INR,336,774dce79-67e0-4820-8013-c7a7347993ce,2,W,Creature — Human Soldier,Cornice retro,Evyn Fong
 f1f8982d-909a-4cb5-9e4a-158a11e7b652,"Sheoldred, Whispering One",PLST,JMP-278,9218b56d-aaec-482f-99e9-d95d227bfe25,7,B,Legendary Creature — Phyrexian Praetor,,Jana Schirmer & Johannes Voss
 f1fa16ec-b4ab-4da8-a1fa-cf6c303edc7a,Defiler of Faith,DMU,385,88ac2d09-7993-4bce-8aae-b2683c5c25a5,5,W,Creature — Phyrexian Human,Extended art,Magali Villeneuve
 f1fb8ca6-7351-457a-b2a4-48f57ec3c64a,Rat,TGTC,2,7c753b68-b519-43ba-9c58-4902f4850626,0,B,Token Creature — Rat,Setpromo,Nils Hamm
@@ -36435,6 +36480,7 @@ f37b9440-64fb-4467-9840-92610f19ccd7,Path to Exile,PLST,E02-3,d683d985-9888-4d21
 f37c9abd-3d79-4c2e-8d8f-c3157a2a9db6,Batterskull,PLST,NPH-130,d12e5ce0-5705-4c35-9a93-b883db52c80c,5,,Artifact — Equipment,,Mark Zug
 f37f2926-c653-4de4-83f8-3b493317c430,Ancient Cellarspawn,DSC,47,b8510b34-0e5f-4639-9db1-1ba40d84b800,3,B,Enchantment Creature — Horror,Extended art · Enchantment,Alexandre Honoré
 f37f3696-a780-4203-8ae9-06e14235066b,Champion of Lambholt,NEC,115,c549b0fd-1e08-4873-952e-a14dc45a0fd2,3,G,Creature — Human Warrior,,Christopher Moeller
+f3802a09-d9f8-45d8-afc8-1182dce715b4,Nahiri's Lithoforming,PZNR,151p,888e711a-1251-4704-8ef1-b4b98ec54b5a,2,R,Sorcery,Promopack · Stamped,Campbell White
 f380e07a-9d5c-4579-93f5-4cf52d90897d,Lure,5ED,314,7a7425ba-4478-4bc4-855f-abf947ea4fa2,3,G,Enchantment — Aura,Cornice retro,Anson Maddocks
 f3821ab6-495b-4e07-83be-56851170c320,Moon-Blessed Cleric,PLST,AFR-26,89ed0598-a3ee-4d14-9a35-25e0dd80d9fb,3,W,Creature — Human Elf Cleric,,Marta Nael
 f3869752-eade-4e7a-8dd1-68cafb9e10be,"Vraska, Soul of Stone",FRA,277,cad63b31-667b-4518-bc49-be4ffb82bc63,3,RUW,Legendary Creature — Gorgon Wizard,,Kieran Yanner
@@ -37747,6 +37793,7 @@ fbe04cb8-a8b9-4241-baae-b398a2509a3a,Mystical Dispute,ELD,58,48390b8d-db41-48a5-
 fbe2c9e8-e35a-47a4-bcad-7c1c16dcdfcf,Psychosis Crawler,CLB,869,2876e74f-a242-4995-9702-0b737a1ab67a,5,,Artifact Creature — Phyrexian Horror,,Stephan Martiniere
 fbe47ed7-33a9-4464-b720-d738af997159,Icy Manipulator,CED,249,3608f1f7-8dc5-4dd1-ae91-c830e1de9529,4,,Artifact,Cornice retro,Douglas Shuler
 fbe64367-aca8-45a1-967b-5650520e3e19,Tasha's Hideous Laughter,PAFR,78p,e352f5b9-6406-4914-bc79-f24608be6bc9,3,U,Sorcery,Promopack · Stamped,Ilse Gort
+fbea42c8-6e9f-499d-9d26-401536afd5c2,"Oona, Queen of the Fae",ZNC,98,6052822d-47a2-4d69-a32d-40cdd600d7a9,6,BU,Legendary Creature — Faerie Wizard,,Adam Rex
 fbea5a3c-03b7-44da-b8f7-534a962b8e1e,Feline Sovereign,M21,374,05f0feb6-6783-49fd-acf6-68b44aaff846,3,G,Creature — Cat,Extended art,Dan Murayama Scott
 fbecc305-a35a-47b2-a825-f48ce1171b79,Legacy Weapon,DMR,450,aa1a248d-2f76-4f15-b065-08f299af07b9,7,BGRUW,Legendary Artifact,Borderless · Invertita,Jeff Miracola
 fbeeb7d0-cda8-414b-82d3-a83f1883bdd2,Blasphemous Act,EOC,86,7a2484a9-04fd-41a0-8224-610c1c07ed10,9,R,Sorcery,,Daarken
